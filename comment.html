@@ -149,10 +149,14 @@
     if(e.target.closest('#yesBtn')){
       Up.firstElementChild.src='recourses/vectors/thumbs-up[accent].svg'
       Down.firstElementChild.src='recourses/vectors/thumbs-down[grey].svg'
+      Up.style = 'transition:all 0.2s ease ; color: var(--accent);border-color: var(--accent)'
+      Down.style = ''
     }
     if(e.target.closest('#noBtn')){
       Up.firstElementChild.src='recourses/vectors/thumbs-up[grey].svg'
       Down.firstElementChild.src='recourses/vectors/thumbs-down[accent].svg'
+      Down.style = 'transition:all 0.2s ease ;color: var(--accent);border-color: var(--accent)'
+      Up.style = ''
     }
   })
 </script>

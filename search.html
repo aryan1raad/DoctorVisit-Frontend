@@ -14,7 +14,7 @@
         <div class="profile" >      
             <div class="name">فاطمه طيبی</div>
             <div class="avatar" >
-                <img src="recourses\images\header profile.jpg">
+                <img src="recourses/images/header profile.jpg" alt="avatar">
             </div>
         </div>
         <div class="links">
@@ -25,7 +25,7 @@
         </div>
         <div class="logo">
             <span class="logo-text"><span style="color: rgb(0, 0, 0);">دکتر </span>رزرو </span>
-            <img src="recourses\logo\logo.png">
+            <img src="recourses/logo/logo.png" alt="logo">
         </div>
     </header>
     <section class="section1"> 
@@ -33,157 +33,110 @@
             <h2>فقط یک جستجو با بهترین پزشکان فاصله دارید</h2>
             <p>در کمتر از ۱ دقیقه نوبت خود را رزرو کنید</p>
             <div class="search">
-                <img src="recourses\images\elements.png">
-                <input type="text" placeholder="پزشک یا تخصص مورد نظر خود را جستجو کنید" />
+                <!-- magnifier button: clicking this triggers the search -->
+                <img id="searchBtn" src="recourses/images/elements.png" alt="search" style="cursor:pointer;">
+                <input id="mainSearchInput" type="text" placeholder="پزشک یا تخصص مورد نظر خود را جستجو کنید" />
             </div>
         </div> 
     </section> 
     <section class="section2">
         <div class="section2-in">
-            <div class="sectionone">                    
-                <div class="sectionone-in">                                
-                    <div class="angry-grid">                                       
-                        <div id="item-0"><img src="recourses\images\Picture.png"></div>                                  
-                        <div id="item-1">                                           
-                            <a class="btn1">پشتیبانی</a>                                              
-                            <a class="btn2">رزرو نوبت</a>                                    
-                        </div>                                      
-                        <div id="item-2">                                         
-                            <div class="doctor-row">                                                         
-                                <div class="doctor-code">                                                          
-                                    <span>کد نظام پزشکی: ۵۹۳۰۲</span>                                                          
-                                    <img src="recourses\logo\Vector.png" class="check-icon" alt="check">                                                                  
-                                </div>                                                  
-                                <div class="doctor-name">                                                  
-                                    دکتر علی راد                                              
-                                </div>                                               
-                            </div>                                   
-                            <div class="doctor-info">                                                     
-                                <p class="doctor-specialty">متخصص ریه</p>                                                    
-                                <div class="rating">                                                       
-                                    <span class="rate-number">(۱۵۰ نظر)</span>                                                        
-                                    <span class="stars">★★★★★</span>                                                
-                                </div>                                              
-                            </div>                                 
-                        </div>                                                  
-                        <div id="item-3">                                        
-                            <div class="address">                                             
-                                ۳۶آدرس مطب: تهران، هفت تیر، خیابان بهارشیراز، پلاک                                                 
-                                <img src="recourses\logo\map-pinpoint-02.png" >                                    
-                            </div>                                           
-                            <div class="time">                                              
-                                اولین نوبت در دسترس: دوشنبه ۲۴ دی                                                 
-                                <img src="recourses\logo\alarm-clock.png" >                                             
-                            </div>                                    
-                        </div>                        
-                    </div>
-                </div>
-                <div class="sectionone-in">                                
-                    <div class="angry-grid">                                       
-                        <div id="item-0"><img src="recourses\images\Picture.png"></div>                                  
-                        <div id="item-1">                                           
-                            <a class="btn1">پشتیبانی</a>                                              
-                            <a class="btn2">رزرو نوبت</a>                                    
-                        </div>                                      
-                        <div id="item-2">                                         
-                            <div class="doctor-row">                                                         
-                                <div class="doctor-code">                                                          
-                                    <span>کد نظام پزشکی: ۵۹۳۰۲</span>                                                          
-                                    <img src="recourses\logo\Vector.png" class="check-icon" alt="check">                                                                  
-                                </div>                                                  
-                                <div class="doctor-name">                                                  
-                                    دکتر علی راد                                              
-                                </div>                                               
-                            </div>                                   
-                            <div class="doctor-info">                                                     
-                                <p class="doctor-specialty">متخصص ریه</p>                                                    
-                                <div class="rating">                                                       
-                                    <span class="rate-number">(۱۵۰ نظر)</span>                                                        
-                                    <span class="stars">★★★★★</span>                                                
-                                </div>                                              
-                            </div>                                 
-                        </div>                                                  
-                        <div id="item-3">                                        
-                            <div class="address">                                             
-                                ۳۶آدرس مطب: تهران، هفت تیر، خیابان بهارشیراز، پلاک                                                 
-                                <img src="recourses\logo\map-pinpoint-02.png" >                                    
-                            </div>                                           
-                            <div class="time">                                              
-                                اولین نوبت در دسترس: دوشنبه ۲۴ دی                                                 
-                                <img src="recourses\logo\alarm-clock.png" >                                             
-                            </div>                                    
-                        </div>                        
-                    </div>
-                </div>                                
+            <div class="sectionone" id="doctorsList">                    
+                <!-- doctors will be rendered here dynamically -->
             </div>      
             <div class="filter-box" dir="rtl">          
                 <div class="filter-header">           
                     <h3>فیلترها</h3>           
-                    <a href="#">حذف همه فیلترها ✕</a>          
+                    <a href="#" id="clearFilters">حذف همه فیلترها ✕</a>          
                 </div>          
                 <div class="filterbox-in">           
-                    <input type="text" placeholder="جستجو پزشک">           
+                    <input id="panelSearch" type="text" placeholder="جستجو پزشک">           
                     <label class="label1">نام یا تخصص مورد نظرتان را وارد کنید.</label>            
                 </div>                    
                 <hr>                      
                 <div class="filterbox-in">                          
                     <label>تخصص ها</label>                           
-                    <select>                                               
-                        <option>تخصص مورد نظر را انتخاب کنید</option>
+                    <select id="specialtySelect">  
+                        <option value="">تخصص مورد نظر خود را انتخاب کنید</option>            
+                        <option value="متخصص قلب">متخصص قلب</option>
+                        <option value="متخصص ریه">متخصص ریه</option>
+                        <option value="متخصص ارتوپدی">متخصص ارتوپدی</option>
+                        <option value="متخصص عصبی">متخصص عصبی</option>
+                        <option value="متخصص ارتوپدی">ارتوپدی</option>
+                        <option value="متخصص پوست">متخصص پوست</option>
+                        <option value="متخصص زنان">متخصص زنان</option>
                     </select>             
                 </div>            
                 <hr>         
                 <div class="filterbox-in">                                   
                     <label>بیمه</label>         
-                    <select>          
-                        <option>بیمه مورد نظر را انتخاب کنید</option>              
+                    <select id="insuranceSelect">          
+                        <option value="">بیمه مورد نظر را انتخاب کنید</option>
+                        <option value="بیمه تجارت">بیمه تجارت</option>
+                        <option value="بیمه آرمان">بیمه آرمان</option>
+                        <option value="بیمه دی">بیمه دی</option>
+                        <option value="بیمه سلامت">بیمه سلامت</option>
+                        <option value="بیمه کوثر">بیمه کوثر</option>
+                        <option value="بیمه رازی">بیمه رازی</option>
+                        <option value="بیمه سینا">بیمه سینا</option>
+                        <option value="بیمه کیا">بیمه کیا</option>
+                        <option value="بیمه رفاه">بیمه رفاه</option>
                     </select>          
                 </div>        
                 <hr>          
                 <div class="filterbox-in">            
                     <label>تجربه کاری</label>             
-                    <select>                         
-                        <option>۵ سال به بالا</option>              
+                    <select id="experienceSelect">                         
+                        <option value="">همه سطوح</option>
+                        <option value="5+">۵ سال به بالا</option>
+                        <option value="10+">۱۰ سال به بالا</option>
+                        <option value="15+">۱۵ سال به بالا</option>
                     </select>               
                 </div>        
                 <hr>               
                 <div class="filterbox-in">           
                     <label>وضعیت نوبت دهی</label>            
-                    <select>             
-                        <option>وضعیت مورد نظر را انتخاب کنید</option>             
-                    </select>                      
+                    <select id="statusSelect">             
+                        <option value="">وضعیت مورد نظر را انتخاب کنید</option>
+                        <option value="available">نوبت موجود</option>
+                        <option value="not-available">نوبت ناموجود</option>
+                    </select>                       
                     <div class="checkbox-group">    
-                        <label><input type="checkbox" checked> پزشکان دارای نوبت خالی</label>             
-                        <label><input type="checkbox"> امکان ویزیت آنلاین</label>                 
-                        <label><input type="checkbox" checked> امکان نوبت حضوری</label>                
+                        <label><input data-default="true" type="checkbox" class="status-checkbox" value="hasAvailable"> پزشکان دارای نوبت خالی</label>             
+                        <label><input data-default="false" type="checkbox" class="status-checkbox" value="online"> امکان ویزیت آنلاین</label>                 
+                        <label><input data-default="true" type="checkbox" class="status-checkbox" value="inPerson"> امکان نوبت حضوری</label>                
                     </div>       
                 </div>      
                 <hr>       
                 <div class="filterbox-in">     
                     <label>شهر</label>          
-                    <select>            
-                        <option>انتخاب شهر</option>           
+                    <select id="citySelect">            
+                        <option value="">انتخاب شهر</option>
+                        <option value="تهران">تهران</option>
+                        <option value="اصفهان">اصفهان</option>
+                        <option value="شیراز">شیراز</option>
+                        <option value="تبریز">تبریز</option>
                     </select>                                
-                    <div class="checkbox-group">            
-                        <label><input type="checkbox"> تهران</label>             
-                        <label><input type="checkbox"> اصفهان</label>             
-                        <label><input type="checkbox"> شیراز</label>             
-                        <label><input type="checkbox"> تبریز</label>                                
+                    <div class="checkbox-group city-group">            
+                        <label><input data-default="false" type="checkbox" value="تهران"> تهران</label>             
+                        <label><input data-default="false" type="checkbox" value="اصفهان"> اصفهان</label>             
+                        <label><input data-default="false" type="checkbox" value="شیراز"> شیراز</label>             
+                        <label><input data-default="false" type="checkbox" value="تبریز"> تبریز</label>                                
                     </div>         
                 </div>          
                 <hr>                          
                 <div class="filterbox-in">            
                     <label>جنسیت پزشک</label>          
                     <div class="gender">           
-                        <label><input type="checkbox" name="gender" checked> خانم</label>          
-                        <label><input type="checkbox" name="gender"> آقا</label>           
+                        <label><input data-default="true" type="checkbox" name="gender" value="خانم"> خانم</label>          
+                        <label><input data-default="false" type="checkbox" name="gender" value="آقا"> آقا</label>           
                     </div>        
                 </div>          
-                <button class="button">اعمال فیلترها</button> 
+                <button class="button" id="applyFiltersBtn">اعمال فیلترها</button> 
             </div>
         </div>
     </section>
-    <footer class="footer" dir="rtl">   
+    <footer class="footer">   
       <div class="footer-top">    
         <div class="div3">     
           <div style="display:flex;gap:40px;justify-content:space-between">    
@@ -207,14 +160,14 @@
         <div class="cocontact"> 
           <div class="group"> 
             <h4>اطلاعات تماس</h4>         
-            <img src="recourses\logo\smart-phone-01-stroke-rounded 1.png" />           
+            <img src="recourses/logo/smart-phone-01-stroke-rounded 1.png" alt="phone"/>           
             <div class="phones">        
               <div>0912-345-6789</div>       
               <div>0912-345-6790</div>     
             </div> 
           </div>    
           <div class="group">   
-            <img src="recourses\logo\phone 3.png" />  
+            <img src="recourses/logo/phone 3.png" alt="phone"/>  
             <div class="phones">  
               <div>021-77 345867</div>  
               <div>021-77 345868</div>  
@@ -234,16 +187,476 @@
       </div>    
        <div class="footer-bottom">
         <div class="socials">           
-          <button ><img src="recourses\logo\whatsapp.png" /></button>      
-          <button ><img src="recourses\logo\instagram.png" /></button>
-          <button ><img src="recourses\logo\telegram.png" /></button>     
-          <button ><img src="recourses\logo\linkedin-01.png" /></button>    
-        </div>               
+          <button ><img src="recourses/logo/whatsapp.png" alt="whatsapp" /></button>      
+          <button ><img src="recourses/logo/instagram.png" alt="instagram" /></button>
+          <button ><img src="recourses/logo/telegram.png" alt="telegram" /></button>     
+          <button ><img src="recourses/logo/linkedin-01.png" alt="linkedin" /></button>    
+        </div>                
         <div class="brand">    
-          <div class="plus"><img src="recourses\logo\logo.png" /></div>   
+          <div class="plus"><img src="recourses/logo/logo.png" alt="logo" /></div>   
           <div class="logo">دکتر <span style="color:#4179F0">رزرو</span></div>
         </div>
       </div>
-    </footer>           
+    </footer>   
+    <script>
+        // ============================================
+        // DOCTORS DATABASE - DYNAMIC DATA
+        // (kept identical, small normalization-only changes below)
+        // ============================================
+        const doctors = [
+            {
+                id: 1,
+                name: 'دکتر علی راد',
+                specialty: 'متخصص ریه',
+                code: '۵۹۳۰۲',
+                city: 'تهران',
+                address: 'تهران، هفت تیر، خیابان بهارشیراز، پلاک ۳۶',
+                nextAppointment: 'دوشنبه ۲۴ دی',
+                rating: 5,
+                reviews: 150,
+                gender: 'آقا',
+                experience: 12,
+                insurance: ['بیمه تجارت', 'بیمه آرمان'],
+                online: true,
+                inPerson: true,
+                available: true
+            },
+            {
+                id: 2,
+                name: 'دکتر فاطمه موسوی',
+                specialty: 'متخصص قلب',
+                code: '۵۹۳۰۳',
+                city: 'تهران',
+                address: 'تهران، خیابان کارگر شمالی، پلاک ۱۲',
+                nextAppointment: 'سه‌شنبه ۲۵ دی',
+                rating: 5,
+                reviews: 320,
+                gender: 'خانم',
+                experience: 15,
+                insurance: ['بیمه دی', 'بیمه سلامت'],
+                online: true,
+                inPerson: true,
+                available: true
+            },
+            {
+                id: 3,
+                name: 'دکتر محمد حسینی',
+                specialty: 'متخصص ارتوپدی',
+                code: '۵۹۳۰۴',
+                city: 'اصفهان',
+                address: 'اصفهان، خیابان هشت بهشت، پلاک ۲۵',
+                nextAppointment: 'چهارشنبه ۲۶ دی',
+                rating: 4,
+                reviews: 210,
+                gender: 'آقا',
+                experience: 18,
+                insurance: ['بیمه آرمان', 'بیمه کوثر'],
+                online: false,
+                inPerson: true,
+                available: true
+            },
+            {
+                id: 4,
+                name: 'دکتر سارا احمدی',
+                specialty: 'متخصص پوست',
+                code: '۵۹۳۰۵',
+                city: 'تهران',
+                address: 'تهران، خیابان ولیعصر، پلاک ۸۷',
+                nextAppointment: 'پنج‌شنبه ۲۷ دی',
+                rating: 5,
+                reviews: 280,
+                gender: 'خانم',
+                experience: 10,
+                insurance: ['بیمه تجارت', 'بیمه کیا'],
+                online: true,
+                inPerson: true,
+                available: true
+            },
+            {
+                id: 5,
+                name: 'دکتر رضا کاظمی',
+                specialty: 'متخصص ریه',
+                code: '۵۹۳۰۶',
+                city: 'شیراز',
+                address: 'شیراز، خیابان اداب، پلاک ۱۵',
+                nextAppointment: 'شنبه ۲۸ دی',
+                rating: 4,
+                reviews: 165,
+                gender: 'آقا',
+                experience: 14,
+                insurance: ['بیمه رازی', 'بیمه سینا'],
+                online: true,
+                inPerson: true,
+                available: false
+            },
+            {
+                id: 6,
+                name: 'دکتر مریم شاهدی',
+                specialty: 'متخصص زنان',
+                code: '۵۹۳۰۷',
+                city: 'تهران',
+                address: 'تهران، خیابان امیرآباد، پلاک ۴۲',
+                nextAppointment: 'دوشنبه ۳۰ دی',
+                rating: 5,
+                reviews: 390,
+                gender: 'خانم',
+                experience: 20,
+                insurance: ['بیمه دی', 'بیمه آرمان'],
+                online: false,
+                inPerson: true,
+                available: true
+            },
+            {
+                id: 7,
+                name: 'دکتر علیرضا خسروی',
+                specialty: 'متخصص عصبی',
+                code: '۵۹۳۰۸',
+                city: 'تبریز',
+                address: 'تبریز، خیابان شریف، پلاک ۶۷',
+                nextAppointment: 'سه‌شنبه ۱ بهمن',
+                rating: 4,
+                reviews: 140,
+                gender: 'آقا',
+                experience: 16,
+                insurance: ['بیمه کوثر', 'بیمه رفاه'],
+                online: true,
+                inPerson: true,
+                available: true
+            },
+            {
+                id: 8,
+                name: 'دکتر نیلا جلالی',
+                specialty: 'متخصص قلب',
+                code: '۵۹۳۰۹',
+                city: 'اصفهان',
+                address: 'اصفهان، خیابان چهاربراه شهاب، پلاک ۵۳',
+                nextAppointment: 'چهارشنبه ۲ بهمن',
+                rating: 5,
+                reviews: 350,
+                gender: 'خانم',
+                experience: 13,
+                insurance: ['بیمه تجارت', 'بیمه سلامت'],
+                online: true,
+                inPerson: true,
+                available: true
+            }
+        ];
+
+        // ============================================
+        // PAGE INIT
+        // ============================================
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Page loaded — search ready');
+
+            // Render all doctors initially
+            renderDoctors(doctors);
+
+            // Initialize interactive features
+            initializeSearchHandlers();
+            initializeDoctorCards();
+            initializeFilters();
+        });
+
+        // ============================================
+        // Normalization helpers (Persian/Arabic character normalization)
+        // ============================================
+        function normalizePersian(input) {
+            if (!input && input !== 0) return '';
+            return String(input)
+                .replace(/\u200C/g, '')          // remove zero-width non-joiner
+                .replace(/[\u064B-\u0652]/g, '') // remove Arabic diacritics if any
+                .replace(/ي/g, 'ی')               // Arabic Yeh -> Persian Yeh
+                .replace(/ك/g, 'ک')               // Arabic Kaf -> Persian Kaf
+                .replace(/[أإآ]/g, 'ا')           // different Alef forms
+                .replace(/ؤ/g, 'و')
+                .replace(/ئ/g, 'ی')
+                .replace(/ھ/g, 'ه')
+                .replace(/\s+/g, ' ')            // collapse whitespace
+                .trim()
+                .toLowerCase();
+        }
+
+        // ============================================
+        // RENDER DOCTORS
+        // ============================================
+        function renderDoctors(doctorsToShow) {
+            const doctorContainer = document.getElementById('doctorsList');
+            doctorContainer.innerHTML = '';
+
+            if (!doctorsToShow || doctorsToShow.length === 0) {
+                doctorContainer.innerHTML = `
+                    <div style="padding: 40px; text-align: center; color: #666; font-size: 18px;">
+                        ⚠️ پزشکی با این مشخصات یافت نشد
+                    </div>
+                `;
+                return;
+            }
+
+            doctorsToShow.forEach(doctor => {
+                const doctorCard = document.createElement('div');
+                doctorCard.className = 'sectionone-in';
+
+                doctorCard.innerHTML = `
+                    <div class="angry-grid">                                       
+                        <div id="item-0"><img src="recourses/images/Picture.png" alt="${doctor.name}"></div>                                  
+                        <div id="item-1">                                           
+                            <a class="btn1">پشتیبانی</a>                                              
+                            <a class="btn2">رزرو نوبت</a>                                    
+                        </div>                                      
+                        <div id="item-2">                                         
+                            <div class="doctor-row">                                                         
+                                <div class="doctor-code">                                                          
+                                    <span>کد نظام پزشکی: ${doctor.code}</span>                                                          
+                                    <img src="recourses/logo/Vector.png" class="check-icon" alt="check">                                                                   
+                                </div>                                                  
+                                <div class="doctor-name">                                                  
+                                    ${doctor.name}                                              
+                                </div>                                               
+                            </div>                                   
+                            <div class="doctor-info">                                                     
+                                <p class="doctor-specialty">${doctor.specialty}</p>                                                    
+                                <div class="rating">                                                       
+                                    <span class="rate-number">(${doctor.reviews} نظر)</span>                                                        
+                                    <span class="stars">${'★'.repeat(doctor.rating)}${'☆'.repeat(5-doctor.rating)}</span>                                                
+                                </div>                                              
+                            </div>                                  
+                        </div>                                                  
+                        <div id="item-3">                                         
+                            <div class="address">                                             
+                                آدرس مطب: ${doctor.address}                                                 
+                                <img src="recourses/logo/map-pinpoint-02.png" alt="map">                                     
+                            </div>                                           
+                            <div class="time">                                              
+                                اولین نوبت در دسترس: ${doctor.nextAppointment}                                                 
+                                <img src="recourses/logo/alarm-clock.png" alt="time">                                             
+                            </div>                                    
+                        </div>                        
+                    </div>
+                `;
+
+                doctorContainer.appendChild(doctorCard);
+            });
+
+            initializeDoctorCards();
+        }
+
+        // ============================================
+        // SEARCH HANDLERS (magnifier click triggers search)
+        // ============================================
+        function initializeSearchHandlers() {
+            const searchBtn = document.getElementById('searchBtn');
+            const mainInput = document.getElementById('mainSearchInput');
+
+            // clicking magnifier triggers full filter+search
+            if (searchBtn) {
+                searchBtn.addEventListener('click', function() {
+                    console.log('Magnifier clicked — running search');
+                    applyAllFilters();
+                });
+            }
+
+            // pressing Enter inside main input will trigger search too
+            if (mainInput) {
+                mainInput.addEventListener('keydown', function(e) {
+                    if (e.key === 'Enter') {
+                        e.preventDefault();
+                        console.log('Enter pressed — running search');
+                        applyAllFilters();
+                    }
+                });
+            }
+
+            // IMPORTANT: do NOT search on every keystroke — that was the request
+        }
+
+        // ============================================
+        // APPLY ALL FILTERS (with normalization)
+        // ============================================
+        function applyAllFilters() {
+            const rawSearch = (document.getElementById('mainSearchInput').value || '').trim();
+            const searchText = normalizePersian(rawSearch);
+
+            // panel search (if user typed inside filter panel) — we'll treat it as additional filter
+            const rawPanel = (document.getElementById('panelSearch').value || '').trim();
+            const panelText = normalizePersian(rawPanel);
+
+            const specialty = document.getElementById('specialtySelect').value;
+            const insurance = document.getElementById('insuranceSelect').value;
+            const experience = document.getElementById('experienceSelect').value;
+            const status = document.getElementById('statusSelect').value;
+            const citySelect = document.getElementById('citySelect').value;
+
+            // gather city checkboxes
+            const cityChecked = Array.from(document.querySelectorAll('.city-group input[type="checkbox"]:checked')).map(cb => cb.value);
+
+            // gather status checkboxes
+            const statusChecks = Array.from(document.querySelectorAll('.status-checkbox:checked')).map(cb => cb.value);
+
+            // gender (could be multiple checked)
+            const genderChecked = Array.from(document.querySelectorAll('input[name="gender"]:checked')).map(cb => cb.value);
+
+            const filtered = doctors.filter(d => {
+                // normalize doctor fields for robust matching - keep full name including "دکتر"
+                const normalizedName = normalizePersian(d.name);
+                const normalizedSpecialty = normalizePersian(d.specialty);
+                const normalizedInsurances = d.insurance.map(i => normalizePersian(i));
+
+                // search text check (matches name or specialty)
+                const matchesSearch = (searchText === '' && panelText === '') ||
+                                      (searchText !== '' && (normalizedName.includes(searchText) || normalizedSpecialty.includes(searchText))) ||
+                                      (panelText !== '' && (normalizedName.includes(panelText) || normalizedSpecialty.includes(panelText)));
+
+                // specialty
+                const matchesSpecialty = !specialty || specialty === '' || normalizePersian(d.specialty) === normalizePersian(specialty);
+
+                // insurance
+                const matchesInsurance = !insurance || insurance === '' || normalizedInsurances.some(ins => ins === normalizePersian(insurance));
+
+                // experience
+                let matchesExperience = true;
+                if (experience && experience !== '') {
+                    if (experience === '5+') matchesExperience = d.experience >= 5;
+                    if (experience === '10+') matchesExperience = d.experience >= 10;
+                    if (experience === '15+') matchesExperience = d.experience >= 15;
+                }
+
+                // status select (available/not)
+                let matchesStatusSelect = true;
+                if (status === 'available') matchesStatusSelect = d.available === true;
+                if (status === 'not-available') matchesStatusSelect = d.available === false;
+
+                // status checkboxes (online / inPerson / hasAvailable) - if any checked, treat as AND across different flags
+                let matchesStatusChecks = true;
+                if (statusChecks.length > 0) {
+                    matchesStatusChecks = statusChecks.every(flag => {
+                        if (flag === 'online') return d.online === true;
+                        if (flag === 'inPerson') return d.inPerson === true;
+                        if (flag === 'hasAvailable') return d.available === true;
+                        return true;
+                    });
+                }
+
+                // city select and city checkboxes: if select chosen -> use select; else if any city checkboxes checked -> use those
+                let matchesCity = true;
+                if (citySelect && citySelect !== '') {
+                    matchesCity = d.city === citySelect;
+                } else if (cityChecked.length > 0) {
+                    matchesCity = cityChecked.includes(d.city);
+                }
+
+                // gender
+                let matchesGender = true;
+                if (genderChecked.length > 0) {
+                    matchesGender = genderChecked.includes(d.gender);
+                }
+
+                return matchesSearch && matchesSpecialty && matchesInsurance && matchesExperience && matchesStatusSelect && matchesStatusChecks && matchesCity && matchesGender;
+            });
+
+            console.log('applyAllFilters -> results:', filtered.length);
+            renderDoctors(filtered);
+        }
+
+        // ============================================
+        // DOCTOR CARD: hover + buttons
+        // ============================================
+        function initializeDoctorCards() {
+            const doctorCards = document.querySelectorAll('.sectionone-in');
+
+            doctorCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.boxShadow = '0 8px 16px rgba(0, 0, 0, 0.12)';
+                });
+                card.addEventListener('mouseleave', function() {
+                    this.style.boxShadow = '';
+                    this.style.transform = '';
+                });
+
+                const reserveBtn = card.querySelector('.btn2');
+                if (reserveBtn) {
+                    reserveBtn.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        const doctorName = card.querySelector('.doctor-name').textContent;
+                        const specialty = card.querySelector('.doctor-specialty').textContent;
+                        const code = card.querySelector('.doctor-code span').textContent;
+                        handleReservation(doctorName, specialty, code);
+                    });
+                }
+
+                const supportBtn = card.querySelector('.btn1');
+                if (supportBtn) {
+                    supportBtn.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        const doctorName = card.querySelector('.doctor-name').textContent;
+                        handleSupport(doctorName);
+                    });
+                }
+            });
+        }
+
+        // ============================================
+        // RESERVATION / SUPPORT (same as before)
+        // ============================================
+        // function handleReservation(doctorName, specialty, code) {
+        //     const message = `\n📋 درخواست رزرو نوبت\n\n👨‍⚕️ نام پزشک: ${doctorName}\n🏥 تخصص: ${specialty}\n🔐 کد: ${code}\n\nآیا میخواهید نوبت رزرو کنید؟`;
+        //     alert(message);
+        //     console.log('Reservation requested for', doctorName);
+        // }
+
+        // function handleSupport(doctorName) {
+        //     const message = `\n📞 تماس با پشتیبانی\n\nبرای ${doctorName}\n\nشماره‌های تماس:\n📱 0912-345-6789\n☎️ 021-77345867\n\nزمان کاری: شنبه تا چهارشنبه ۹ تا ۱۸`;
+        //     alert(message);
+        //     console.log('Support shown for', doctorName);
+        // }
+
+        // ============================================
+        // FILTERS: init, apply button, clear
+        // ============================================
+        function initializeFilters() {
+            // apply button - click to filter
+            const applyBtn = document.getElementById('applyFiltersBtn');
+            if (applyBtn) applyBtn.addEventListener('click', function(e) {
+                e.preventDefault();
+                applyAllFilters();
+                // alert('✅ فیلترها اعمال شدند');
+            });
+
+            // clear link
+            const clearLink = document.getElementById('clearFilters');
+            if (clearLink) clearLink.addEventListener('click', function(e) {
+                e.preventDefault();
+                clearAllFilters();
+            });
+
+            // restore defaults based on data-default attributes
+            resetDefaults();
+        }
+
+        function resetDefaults() {
+            document.querySelectorAll('input[data-default]').forEach(inp => {
+                const val = inp.getAttribute('data-default') === 'true';
+                inp.checked = val;
+            });
+        }
+
+        function clearAllFilters() {
+            console.log('Clearing filters...');
+            document.getElementById('mainSearchInput').value = '';
+            document.getElementById('panelSearch').value = '';
+
+            ['specialtySelect','insuranceSelect','experienceSelect','statusSelect','citySelect'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.selectedIndex = 0;
+            });
+
+            // reset checkboxes to their data-default state
+            resetDefaults();
+
+            renderDoctors(doctors);
+            localStorage.removeItem('appliedFilters');
+            // alert('✅ تمامی فیلترها حذف شدند');
+        }
+
+    </script>        
 </body>
 </html>
